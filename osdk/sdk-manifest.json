@@ -1,0 +1,86 @@
+{
+  "ontologyRid": "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-isco-813-v1",
+  "ontologyApiName": "cloudItonamiAppItonamiCloudItonamiIsco8132",
+  "ontologySha256": "4103772a8fcd1de7954200880dec7784b74ee28a956d6a05ddf87f5a0fa931ea",
+  "ontologyMetadataSha256": "be50366d03e1f3ff86c27208e3827dd6ffe1aa7a616dbef6cdc3bb6405fdc871",
+  "sdkTreeSha256": "d6962a8bfdb41bbfc347f7c4374e0b828186f4eea352cca516cce0ae0f0c4af5",
+  "fileCount": 19,
+  "files": [
+    {
+      "path": "sdk/OntologyMetadata.ts",
+      "sha256": "fa3d55283cbc470fc189d5cc5b9fe7995ce2cf4d92b3d62c070b9dd2e99f7a85"
+    },
+    {
+      "path": "sdk/index.ts",
+      "sha256": "35c6d0d609965b44ce5b32f8443fe33d5b6bf466f39e49d94511604824af6bd3"
+    },
+    {
+      "path": "sdk/ontology/actions.ts",
+      "sha256": "af23da732099361d0fd28604e407922c0eaf907b8e502b1e9afdc2e819948391"
+    },
+    {
+      "path": "sdk/ontology/actions/assignCrewToTask.ts",
+      "sha256": "ba546d07a0f9dc1807c83f78c2182bee8f6a9873f6f6fc9854ad39577bbc28de"
+    },
+    {
+      "path": "sdk/ontology/actions/escalateGovernorReview.ts",
+      "sha256": "140b8b89c8a519f95539cc2b00fd5c9df4c22102ca3dd2aa59fba6d41b95fab7"
+    },
+    {
+      "path": "sdk/ontology/actions/logMachineOperation.ts",
+      "sha256": "c6f4d30f859d19b4d513585267823116f23e986a5b0b9dfe7b23c3a1a29d1870"
+    },
+    {
+      "path": "sdk/ontology/actions/placeSupplyOrder.ts",
+      "sha256": "803b08ec5a94cd4b75079c1ca6ee396d73163388e87f6d5fdb66600cc98164fa"
+    },
+    {
+      "path": "sdk/ontology/actions/verifyChemicalCompliance.ts",
+      "sha256": "4d1bc1c6095b68e59f150c81658d3ac881e119d54d2472281e449e7887d4a749"
+    },
+    {
+      "path": "sdk/ontology/agents.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "sdk/ontology/interfaces.ts",
+      "sha256": "880015bae18831f601d8d4b2bac91a534e2cc2b1b79c6e75658dbf90cf86e3b5"
+    },
+    {
+      "path": "sdk/ontology/interfaces/DomainGovernedArtifact.ts",
+      "sha256": "ae1a4900765b13d0b77c3eeb6e7c78e1a47b8d9b1056a7d6cb33cde7d01ba234"
+    },
+    {
+      "path": "sdk/ontology/objects.ts",
+      "sha256": "2cb624c6ac35ae72a88eb91d5f0e6a7860f822fd903e3c07240cdeee34ad44d0"
+    },
+    {
+      "path": "sdk/ontology/objects/ChemicalSafetyRecord.ts",
+      "sha256": "fd5f00e234bba8af253ebc88ea7bd75551a38ee07fcad4bbf8f5a0831fccaad3"
+    },
+    {
+      "path": "sdk/ontology/objects/GovernorApprovalRecord.ts",
+      "sha256": "82fecbe90c8c8b2987c40df9de081c9643e088606bfd4631391d3837580fad0b"
+    },
+    {
+      "path": "sdk/ontology/objects/MachineOperationLog.ts",
+      "sha256": "3558c0ff1d97fbf869cfe908a122f463196e17b26ee09e63f4038404477c6905"
+    },
+    {
+      "path": "sdk/ontology/objects/PhotoLabCrewMember.ts",
+      "sha256": "8864e79f4cb3321af7804a1b0eda4a930d88c88745be9b57b74f6ecb547a9901"
+    },
+    {
+      "path": "sdk/ontology/objects/ProcessingTask.ts",
+      "sha256": "db64090ebbba226c02191dc8389d7fe05e94648e919f9251c1c7099acf760685"
+    },
+    {
+      "path": "sdk/ontology/objects/SupplyCoordinationOrder.ts",
+      "sha256": "fb33be502fe833131607fc8b448411fdb543db0bf6b54a22df2884ef30c79af2"
+    },
+    {
+      "path": "sdk/ontology/queries.ts",
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    }
+  ]
+}
