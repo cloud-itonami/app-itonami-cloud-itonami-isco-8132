@@ -1,6 +1,6 @@
-export { ChemicalSafetyRecord } from './objects/ChemicalSafetyRecord.js';
-export { GovernorApprovalRecord } from './objects/GovernorApprovalRecord.js';
-export { MachineOperationLog } from './objects/MachineOperationLog.js';
-export { PhotoLabCrewMember } from './objects/PhotoLabCrewMember.js';
-export { ProcessingTask } from './objects/ProcessingTask.js';
-export { SupplyCoordinationOrder } from './objects/SupplyCoordinationOrder.js';
+export { RepositoryAnchor } from './objects/RepositoryAnchor.js';
+export { Isco8132ConceptNode } from './objects/Isco8132ConceptNode.js';
+export { Isco8132CrosswalkEdge } from './objects/Isco8132CrosswalkEdge.js';
+export { Isco8132Receipt } from './objects/Isco8132Receipt.js';
+export { Isco8132SchemeEntry } from './objects/Isco8132SchemeEntry.js';
+export { BunruiTaikeiScheme } from './objects/BunruiTaikeiScheme.js';
