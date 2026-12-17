@@ -1,7 +1,7 @@
 import type { PropertyDef as $PropertyDef } from '@osdk/client';
 import { $osdkMetadata } from '../../OntologyMetadata.js';
 import type { $ExpectedClientVersion } from '../../OntologyMetadata.js';
-import type { PhotoLabCrewMember } from './PhotoLabCrewMember.js';
+import type { Isco8132ConceptNode } from './Isco8132ConceptNode.js';
 import type {
   PropertyKeys as $PropertyKeys,
   ObjectTypeDefinition as $ObjectTypeDefinition,
@@ -15,26 +15,40 @@ import type {
   SingleLinkAccessor as $SingleLinkAccessor,
 } from '@osdk/client';
 
-export namespace MachineOperationLog {
+export namespace Isco8132CrosswalkEdge {
   export type PropertyKeys =
+    | 'canonicalTargetId'
+    | 'conceptNodeId'
     | 'createdAt'
+    | 'crosswalkEdgeId'
     | 'egressPermitted'
-    | 'entityId'
     | 'executionMode'
     | 'governanceStatus'
-    | 'machineId'
-    | 'malfunctionFlag'
-    | 'operatingTimestamp'
-    | 'operatorEntityId'
-    | 'throughputRate'
+    | 'mappingRelation'
+    | 'ontologyVerificationState'
+    | 'repositoryAnchorId'
+    | 'targetConceptCode'
+    | 'targetSchemeCode'
     | 'updatedAt'
     | 'validationDigest';
 
   export interface Links {
-    readonly loggedCrewMembers: $SingleLinkAccessor<PhotoLabCrewMember>;
+    readonly sourceConcept: $SingleLinkAccessor<Isco8132ConceptNode>;
   }
 
   export interface Props {
+    /**
+     *   property status: active
+     *
+     *   display name: 'CanonicalTargetId'
+     */
+    readonly canonicalTargetId: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'ConceptNodeId'
+     */
+    readonly conceptNodeId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -44,15 +58,15 @@ export namespace MachineOperationLog {
     /**
      *   property status: active
      *
-     *   display name: 'EgressPermitted'
+     *   display name: 'CrosswalkEdgeId'
      */
-    readonly egressPermitted: $PropType['boolean'] | undefined;
+    readonly crosswalkEdgeId: $PropType['string'];
     /**
      *   property status: active
      *
-     *   display name: 'EntityId'
+     *   display name: 'EgressPermitted'
      */
-    readonly entityId: $PropType['string'];
+    readonly egressPermitted: $PropType['boolean'] | undefined;
     /**
      *   property status: active
      *
@@ -68,33 +82,33 @@ export namespace MachineOperationLog {
     /**
      *   property status: active
      *
-     *   display name: 'MachineId'
+     *   display name: 'MappingRelation'
      */
-    readonly machineId: $PropType['string'] | undefined;
+    readonly mappingRelation: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'MalfunctionFlag'
+     *   display name: 'OntologyVerificationState'
      */
-    readonly malfunctionFlag: $PropType['boolean'] | undefined;
+    readonly ontologyVerificationState: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'OperatingTimestamp'
+     *   display name: 'RepositoryAnchorId'
      */
-    readonly operatingTimestamp: $PropType['timestamp'] | undefined;
+    readonly repositoryAnchorId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'OperatorEntityId'
+     *   display name: 'TargetConceptCode'
      */
-    readonly operatorEntityId: $PropType['string'] | undefined;
+    readonly targetConceptCode: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'ThroughputRate'
+     *   display name: 'TargetSchemeCode'
      */
-    readonly throughputRate: $PropType['double'] | undefined;
+    readonly targetSchemeCode: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -110,35 +124,35 @@ export namespace MachineOperationLog {
   }
   export type StrictProps = Props;
 
-  export interface ObjectSet extends $ObjectSet<MachineOperationLog, MachineOperationLog.ObjectSet> {}
+  export interface ObjectSet extends $ObjectSet<Isco8132CrosswalkEdge, Isco8132CrosswalkEdge.ObjectSet> {}
 
   export type OsdkInstance<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof MachineOperationLog.Props = keyof MachineOperationLog.Props,
-  > = $Osdk.Instance<MachineOperationLog, OPTIONS, K>;
+    K extends keyof Isco8132CrosswalkEdge.Props = keyof Isco8132CrosswalkEdge.Props,
+  > = $Osdk.Instance<Isco8132CrosswalkEdge, OPTIONS, K>;
 
   /** @deprecated use OsdkInstance */
   export type OsdkObject<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof MachineOperationLog.Props = keyof MachineOperationLog.Props,
+    K extends keyof Isco8132CrosswalkEdge.Props = keyof Isco8132CrosswalkEdge.Props,
   > = OsdkInstance<OPTIONS, K>;
 }
 
-export interface MachineOperationLog extends $ObjectTypeDefinition {
+export interface Isco8132CrosswalkEdge extends $ObjectTypeDefinition {
   osdkMetadata: typeof $osdkMetadata;
   type: 'object';
-  apiName: 'MachineOperationLog';
-  primaryKeyApiName: 'entityId';
+  apiName: 'Isco8132CrosswalkEdge';
+  primaryKeyApiName: 'crosswalkEdgeId';
   primaryKeyType: 'string';
   __DefinitionMetadata?: {
-    objectSet: MachineOperationLog.ObjectSet;
-    props: MachineOperationLog.Props;
-    linksType: MachineOperationLog.Links;
-    strictProps: MachineOperationLog.StrictProps;
-    requiredProps: 'entityId';
-    apiName: 'MachineOperationLog';
-    description: 'An audit-ledger entry recording machine state, throughput, and operational parameters for photographic products processing equipment.';
-    displayName: 'Machine Operation Log';
+    objectSet: Isco8132CrosswalkEdge.ObjectSet;
+    props: Isco8132CrosswalkEdge.Props;
+    linksType: Isco8132CrosswalkEdge.Links;
+    strictProps: Isco8132CrosswalkEdge.StrictProps;
+    requiredProps: 'crosswalkEdgeId';
+    apiName: 'Isco8132CrosswalkEdge';
+    description: 'Deterministic typed crosswalk link connecting ISCO-8132 concepts to external registries.';
+    displayName: 'ISCO-8132 Crosswalk Edge';
     icon: {
       type: 'blueprint';
       color: '#2D72D2';
@@ -146,18 +160,30 @@ export interface MachineOperationLog extends $ObjectTypeDefinition {
     };
     implements: [];
     interfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     inverseInterfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     links: {
-      loggedCrewMembers: $ObjectMetadata.Link<PhotoLabCrewMember, false>;
+      sourceConcept: $ObjectMetadata.Link<Isco8132ConceptNode, false>;
     };
     pluralDisplayName: '';
-    primaryKeyApiName: 'entityId';
+    primaryKeyApiName: 'crosswalkEdgeId';
     primaryKeyType: 'string';
     properties: {
+      /**
+       *   property status: active
+       *
+       *   display name: 'CanonicalTargetId'
+       */
+      canonicalTargetId: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'ConceptNodeId'
+       */
+      conceptNodeId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -167,15 +193,15 @@ export interface MachineOperationLog extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'EgressPermitted'
+       *   display name: 'CrosswalkEdgeId'
        */
-      egressPermitted: $PropertyDef<'boolean', 'nullable', 'single'>;
+      crosswalkEdgeId: $PropertyDef<'string', 'non-nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'EntityId'
+       *   display name: 'EgressPermitted'
        */
-      entityId: $PropertyDef<'string', 'non-nullable', 'single'>;
+      egressPermitted: $PropertyDef<'boolean', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -191,33 +217,33 @@ export interface MachineOperationLog extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'MachineId'
+       *   display name: 'MappingRelation'
        */
-      machineId: $PropertyDef<'string', 'nullable', 'single'>;
+      mappingRelation: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'MalfunctionFlag'
+       *   display name: 'OntologyVerificationState'
        */
-      malfunctionFlag: $PropertyDef<'boolean', 'nullable', 'single'>;
+      ontologyVerificationState: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'OperatingTimestamp'
+       *   display name: 'RepositoryAnchorId'
        */
-      operatingTimestamp: $PropertyDef<'timestamp', 'nullable', 'single'>;
+      repositoryAnchorId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'OperatorEntityId'
+       *   display name: 'TargetConceptCode'
        */
-      operatorEntityId: $PropertyDef<'string', 'nullable', 'single'>;
+      targetConceptCode: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'ThroughputRate'
+       *   display name: 'TargetSchemeCode'
        */
-      throughputRate: $PropertyDef<'double', 'nullable', 'single'>;
+      targetSchemeCode: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -231,21 +257,21 @@ export interface MachineOperationLog extends $ObjectTypeDefinition {
        */
       validationDigest: $PropertyDef<'string', 'nullable', 'single'>;
     };
-    rid: 'ri.MachineOperationLog';
+    rid: 'ri.Isco8132CrosswalkEdge';
     status: 'ACTIVE';
-    titleProperty: 'entityId';
+    titleProperty: 'crosswalkEdgeId';
     type: 'object';
     visibility: undefined;
   };
 }
 
-export const MachineOperationLog = {
+export const Isco8132CrosswalkEdge = {
   type: 'object',
-  apiName: 'MachineOperationLog',
+  apiName: 'Isco8132CrosswalkEdge',
   osdkMetadata: $osdkMetadata,
-  primaryKeyApiName: 'entityId',
+  primaryKeyApiName: 'crosswalkEdgeId',
   primaryKeyType: 'string',
   internalDoNotUseMetadata: {
-    rid: 'ri.MachineOperationLog',
+    rid: 'ri.Isco8132CrosswalkEdge',
   },
-} satisfies MachineOperationLog & { internalDoNotUseMetadata: { rid: string } } as MachineOperationLog;
+} satisfies Isco8132CrosswalkEdge & { internalDoNotUseMetadata: { rid: string } } as Isco8132CrosswalkEdge;
